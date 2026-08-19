@@ -92,6 +92,7 @@ MONGODB_URI=mongodb+srv://donfanky123_db_user:YOUR_PASSWORD@cluster0.q3m8kem.mon
 JWT_SECRET=make_up_something_random_here
 SESSION_SECRET=another_random_string_here
 NODE_ENV=development
+CORS_ORIGINS=https://simple-ecommerce-ap.netlify.app,http://localhost:5000,http://localhost:3000,http://127.0.0.1:5500
 ```
 
 
